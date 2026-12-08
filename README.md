@@ -89,6 +89,10 @@ docs/
 - [设计原理图](docs/Uart_Pin_Schematic_v1.0_P1.png)
 - [指令协议](docs/Uart_Pin_Protocol_v2.md)
 
+## 项目博客
+
+[Uart_Pin 项目介绍](https://bigpig.ongridea.com/x06k7n)
+
 ## 安全说明
 
 - 上电默认所有 CH 为 OFF，两路 AUX 默认关闭
